@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+</body>
+</html>
+<section id="Gradea" class="Gradear-section">
+  <h2 class="section-title">Gradea tu Carta Pokémon</h2>
+
+  <form class="Gradea-form" action="#" method="post" enctype="multipart/form-data">
+
+    <h3 class="form-subtitle">Datos del Cliente</h3>
+
+    <label>Nombres</label>
+    <input type="text" name="nombres" required>
+
+    <label>Apellidos</label>
+    <input type="text" name="apellidos" required>
+
+    <label>Dirección</label>
+    <input type="text" name="direccion" required>
+
+    <label>Número de Teléfono</label>
+    <input type="tel" name="telefono" required>
+
+    <label>Correo Electrónico</label>
+    <input type="email" name="correo" required>
+
+
+    <h3 class="form-subtitle">Información de la Carta</h3>
+
+    <label>Expansión</label>
+    <select name="expansion" required>
+      <option value="">Seleccionar...</option>
+      <option value="scarlet-violet">Scarlet & Violet</option>
+      <option value="paldea-evolved">Paldea Evolved</option>
+      <option value="obsidian-flames">Obsidian Flames</option>
+      <option value="base-set">Base Set</option>
+    </select>
+
+    <label>Tipo de Pokémon</label>
+    <select name="tipo" required>
+      <option value="">Seleccionar...</option>
+      <option value="basico">Básico</option>
+      <option value="ex">Pokémon EX</option>
+      <option value="full-art">Full Art</option>
+      <option value="trainer">Entrenador</option>
+      <option value="supporter">Supporter</option>
+      <option value="item">Item</option>
+      <option value="secret-rare">Secret Rare</option>
+    </select>
+
+    <label>Agregar foto de la carta</label>
+    <input type="file" name="foto" accept="image/*" required>
+
+
+    <h3 class="form-subtitle">Recojo y Envío</h3>
+
+    <label>Lugar de Recojo</label>
+    <input type="text" name="lugar_recojo" placeholder="Dirección o punto de encuentro" required>
+
+    <label>Lugar de Envío</label>
+    <input type="text" name="lugar_envio" placeholder="Dirección para devolver la carta" required>
+
+    <label>Fecha de Recojo</label>
+    <input type="date" name="fecha_recojo" required>
+
+    <label>Fecha Estimada de Devolución</label>
+    <input type="date" name="fecha_entrega" required>
+
+    <p class="form-note">* El tiempo mínimo para el proceso es de 7 días. La hora exacta se coordinará por correo.</p>
+
+    <button class="btn submit" type="submit">Enviar Solicitud</button>
+
+  </form>
+</section>

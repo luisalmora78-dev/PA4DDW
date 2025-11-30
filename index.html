@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PokéGrade Perú — Inicio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">PokéGrade Perú</div>
+      <nav class="main-nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Quiénes somos</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#gradeo">Ubicación</a>
+      </nav>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="WhatsApp">WA</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Bienvenido a <span class="brand-strong">PokéGrade Perú</span></h1>
+        <p class="lead">Compra, vende y gradéa tus cartas Pokémon con confianza.</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="#tienda">Ir a la tienda</a>
+          <a class="btn ghost" href="#gradeo">Ubicación y contacto</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="card-frame flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <img src="imagenes/81bxESE-MgL._AC_UF350,350_QL80_.jpg" alt="Carta Pokémon frente" />
+            </div>
+            <div class="flip-back">
+              <img src="imagenes/71nbfl-JklS._AC_SL1024_.jpg" alt="Carta Pokémon reverso" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="nosotros" class="mv-section">
+    <h2 class="section-title">Nosotros</h2>
+    <div class="mv-grid">
+      <div class="mv-card">
+        <h3>Misión</h3>
+        <p>Brindar a coleccionistas y jugadores una plataforma segura y accesible que permita autenticar cartas Pokémon y conocer su valor real, promoviendo transparencia y confianza en cada compra, venta o intercambio.</p>
+      </div>
+      <div class="mv-card">
+        <h3>Visión</h3>
+        <p>Convertirnos en la plataforma líder en Lima en verificación y valoración de cartas coleccionables, impulsando un mercado más seguro, profesional y sostenible para la comunidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tienda" class="shop-section">
+    <h2 class="section-title">Tienda</h2>
+
+    <div class="shop-grid">
+
+      <article class="shop-card">
+        <img src="imagenes/expansiones.webp" alt="Expansiones" />
+        <h3>Expansiones</h3>
+        <p>Compra sobres y cajas oficiales. Ver catálogo completo.</p>
+        <a class="card-link" href="expansiones.html">Ver expansiones →</a>
+      </article>
+
+      <article class="shop-card">
+        <img src="imagenes/cartas sueltas.webp" alt="Cartas sueltas" />
+        <h3>Cartas sueltas</h3>
+        <p>Busca la carta exacta que necesitas por nombre o número.</p>
+        <a class="card-link" href="cartas.html">Buscar carta →</a>
+      </article>
+
+      <article class="shop-card">
+        <img src="imagenes/gradea.jpg" alt="Vender carta" />
+        <h3>Gradea tu carta</h3>
+        <p>Sube tu carta, define condición y precio. Nosotros conectamos con compradores.</p>
+        <a class="card-link" href="gradea.html">Gradear carta →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="gradeo" class="map-section">
+    <h2 class="section-title">Ubicación & Contacto</h2>
+
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.609936225995!2d-77.04279382509748!3d-12.07209384228806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c87ccebe123%3A0x8d9a62c33c6565dd!2sCentro%20de%20Lima!5e0!3m2!1ses-419!2spe!4v1700000000000"
+        width="100%" 
+        height="350" 
+        style="border:0; border-radius:12px;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="contact-info">
+      <h3>Contáctanos</h3>
+      <p><strong>Email:</strong> contacto.pokegradeperu@gmail.com</p>
+      <p><strong>Teléfono:</strong> +51 999 999 999</p>
+      <p><strong>Ubicación:</strong> Lima, Perú</p>
+    </div>
+  </section>
+
+  <a href="https://wa.me/51999999999" class="whatsapp-bubble" target="_blank">
+    💬
+  </a>
+
+  <script>
+    const flipCard = document.querySelector('.flip-card');
+
+    flipCard.addEventListener('mouseenter', () => {
+      flipCard.classList.add('hover');
+    });
+
+    flipCard.addEventListener('mouseleave', () => {
+      flipCard.classList.remove('hover');
+    });
+
+    flipCard.addEventListener('click', () => {
+      flipCard.classList.toggle('flip');
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+
+

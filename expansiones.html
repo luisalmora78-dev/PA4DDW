@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expansiones — PokéGrade Perú</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="expansiones.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <h1>Expansiones Pokémon</h1>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="filters">
+
+    <h2>Filtros</h2>
+
+    <label for="tipo">Tipo de producto</label>
+    <select id="tipo">
+      <option value="">Todos</option>
+      <option value="booster">Booster Pack</option>
+      <option value="bundle">Booster Bundle</option>
+      <option value="box">Booster Box</option>
+    </select>
+
+    <label for="expansion">Expansión</label>
+    <select id="expansion">
+      <option value="">Todas</option>
+      <option value="obsidian-flames">Obsidian Flames</option>
+      <option value="scarlet-violet">Scarlet & Violet</option>
+      <option value="paldea-evolved">Paldea Evolved</option>
+      <option value="twilight-masquerade">Twilight Masquerade</option>
+    </select>
+
+    <label for="precio">Precio máximo</label>
+    <input type="text" id="precio" placeholder="Ingresar monto">
+
+    <button class="btn-aplicar" id="aplicarBtn">Aplicar filtros</button>
+
+  </aside>
+
+  <main class="products-grid" id="productos">
+  </main>
+
+</div>
+
+<script src="expansiones.js"></script>
+
+</body>
+</html>
+
+

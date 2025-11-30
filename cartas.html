@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Buscar Cartas — PokéGrade Perú</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cartas.css">
+</head>
+
+<body>
+
+<section class="cards-search">
+  <div class="cards-search-inner">
+    <h2>Buscar Carta Pokémon</h2>
+
+    <input type="text" id="searchInput" placeholder="Ejemplo: 059/193, Charizard, etc.">
+
+    <button class="btn search-btn" id="btnBuscar">Buscar</button>
+  </div>
+</section>
+
+<section class="cards-section">
+  <div class="cards-layout">
+
+    <aside class="cards-filters">
+      <h3>Filtros</h3>
+
+      <label>Tipo de expansión:</label>
+      <select id="filtroExp">
+        <option value="">Todas</option>
+        <option value="brilliant-stars">Brilliant Stars</option>
+        <option value="vivid-voltage">Vivid Voltage</option>
+        <option value="crown-zenith">Crown Zenith</option>
+        <option value="evolving-skies">Evolving Skies</option>
+        <option value="fusion-strike">Fusion Strike</option>
+        <option value="astral-radiance">Astral Radiance</option>
+        <option value="chilling-reign">Chilling Reign</option>
+        <option value="darkness-ablaze">Darkness Ablaze</option>
+        <option value="battle-styles">Battle Styles</option>
+      </select>
+
+      <label>Rareza:</label>
+      <select id="filtroRareza">
+        <option value="">Todas</option>
+        <option value="common">Common</option>
+        <option value="rare">Rare</option>
+        <option value="ultra">Ultra</option>
+        <option value="secret">Secret</option>
+      </select>
+
+      <label>PSA Grade:</label>
+      <select id="filtroPSA">
+        <option value="">Todos</option>
+        <option value="10">PSA 10</option>
+        <option value="9">PSA 9</option>
+        <option value="8">PSA 8</option>
+      </select>
+
+      <button class="btn apply-btn" id="btnAplicar">Aplicar filtros</button>
+    </aside>
+
+    <div class="cards-grid" id="resultados"></div>
+
+  </div>
+</section>
+
+<script src="cartas.js"></script>
+
+</body>
+</html>
+
